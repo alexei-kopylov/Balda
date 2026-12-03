@@ -174,7 +174,7 @@ FACTORING в P — не погубит, авось [[DVV16](#ref-DVV16)]!»
 Перманент не загнать в детерминант —  
 Подвел бесенка чертячий талант!  
 Глядь — а Балда доказательство гладит [[Cla26](#ref-Cla26), [OAI26d](#ref-OAI26d)],  
-Да на Ютуб для школьников ладит [[Pol26](#ref-Pol26)],  
+Да на Ютуб для школьников ладит [[Pol26](#ref-Pol26), [VM26](#ref-VM26)],  
 Приговаривая: «Братец мой любимый,  
 Отдохни, родимый…»  
 А продолженье — смотри в [Приложенье](#приложение-a-песня-балды).  
@@ -317,6 +317,8 @@ FACTORING в P — не погубит, авось [[DVV16](#ref-DVV16)]!»
 <a id="ref-Tho84"></a>**[Tho84]** K. Thompson. [*Reflections on Trusting Trust*](https://doi.org/10.1145/358198.358210). In: *Communications of the ACM* 27.8 (1984), pp. 761–763.
 
 <a id="ref-Val79"></a>**[Val79]** L. G. Valiant. [*Completeness classes in algebra*](https://doi.org/10.1145/800135.804419). In: *Proc. 11th Annual ACM Symposium on Theory of Computing (STOC)*. 1979, pp. 249–261.
+
+<a id="ref-VM26"></a>**[VM26]** Vital Math. [*Крупнейший прорыв в теории сложности. Снова без людей. VP ≠ VNP*](https://www.youtube.com/watch?v=KRodYjb1hKk). YouTube. 2026.
 
 <a id="ref-Wol20"></a>**[Wol20]** T. Wolf et al. [*Transformers: State-of-the-Art Natural Language Processing*](https://doi.org/10.18653/v1/2020.emnlp-demos.6). In: *Proc. EMNLP 2020 (System Demonstrations)*. 2020, pp. 38–45.
 
