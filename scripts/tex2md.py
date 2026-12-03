@@ -11,16 +11,44 @@ BIB_PATH = ROOT / "src" / "references.bib"
 OUT_PATH = ROOT / "README.md"
 
 
+def math_to_unicode(expr: str) -> str:
+    """Convert inline LaTeX math used in this paper into clean Unicode/HTML for GFM."""
+    expr = expr.strip()
+    exact_map = {
+        r"2^{\Omega((\log m)^{4/3})}": "2<sup>Ω((log <i>m</i>)<sup>4/3</sup>)</sup>",
+        r"\langle n, n, n \rangle": "⟨<i>n</i>, <i>n</i>, <i>n</i>⟩",
+        r"V = 1 + V": "<i>V</i> = 1 + <i>V</i>",
+        r"\operatorname{Re} s > 7/8": "Re <i>s</i> > 7/8",
+        r"\omega = 9/4": "<i>ω</i> = 9/4",
+        r"\omega": "<i>ω</i>",
+        r"\varepsilon": "<i>ε</i>",
+        r"\approx 17.4": "≈ 17.4",
+    }
+    if expr in exact_map:
+        return exact_map[expr]
+
+    s = expr
+    s = re.sub(r"\\mathrm\{([^}]*)\}", r"\1", s)
+    s = re.sub(r"\\operatorname\{([^}]*)\}", r"\1", s)
+    s = s.replace(r"\neq", "≠")
+    s = s.replace(r"\approx", "≈")
+    s = s.replace(r"\omega", "<i>ω</i>")
+    s = s.replace(r"\varepsilon", "<i>ε</i>")
+    s = s.replace(r"\Omega", "Ω")
+    s = s.replace(r"\langle", "⟨").replace(r"\rangle", "⟩")
+    return s
+
+
 def latex_to_unicode(text: str) -> str:
     """Convert common LaTeX accents, dashes, quotes, and inline macros to GFM."""
-    # Protect math spans so we don't mangle LaTeX math commands
+    # Convert inline math spans to clean Unicode/HTML and protect them from brace stripping
     math_spans = []
 
     def stash_math(m: re.Match) -> str:
-        math_spans.append(m.group(0))
+        math_spans.append(math_to_unicode(m.group(1)))
         return f"\x00MATH{len(math_spans) - 1}\x00"
 
-    text = re.sub(r"\$[^$]+\$", stash_math, text)
+    text = re.sub(r"\$([^$]+)\$", stash_math, text)
 
     # \href{url}{label} -> [label](url)
     def repl_href(m: re.Match) -> str:

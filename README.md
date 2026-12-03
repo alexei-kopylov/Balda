@@ -25,7 +25,7 @@
 Призадумался поп,  
 Стал себе почесывать лоб:  
 «Полином полиному ведь розь [[LR13](#ref-LR13)],  
-$\mathrm{FACTORING}$ в $\mathrm{P}$ — не погубит, авось [[DVV16](#ref-DVV16)]!»  
+FACTORING в P — не погубит, авось [[DVV16](#ref-DVV16)]!»  
 Припомнил Импальяццо манускрипт  
 И понадеялся на добрый Миникрипт [[Imp95](#ref-Imp95)].  
 Поп говорит Балде: «Ладно,  
@@ -133,8 +133,8 @@ $\mathrm{FACTORING}$ в $\mathrm{P}$ — не погубит, авось [[DVV16
 
 Вылез бесенок: «Полно, мужичок,  
 Вышлем тебе весь оброк —  
-Только слушай. Видишь тензор $\langle n, n, n \rangle$ [[Str88](#ref-Str88)]?  
-Выбери $\omega$, коль ты рекордсмен:  
+Только слушай. Видишь тензор ⟨<i>n</i>, <i>n</i>, <i>n</i>⟩ [[Str88](#ref-Str88)]?  
+Выбери <i>ω</i>, коль ты рекордсмен:  
 Кто степень ранга ниже сбросит,  
 Тот пускай оброк уносит.  
 Что ж? Чернила кончились в ручке?  
@@ -153,7 +153,7 @@ $\mathrm{FACTORING}$ в $\mathrm{P}$ — не погубит, авось [[DVV16
 
 Вылез опять бесенок: «Что ты хлопочешь?  
 Будет тебе оброк, коли захочешь…  
-Кто докажет $\mathrm{P} \neq \mathrm{NP}$ [[Coo71](#ref-Coo71), [Лев73](#ref-Lev73)],  
+Кто докажет P ≠ NP [[Coo71](#ref-Coo71), [Лев73](#ref-Lev73)],  
 Тот оброк и уносит себе!»  
 Засмеялся Балда лукаво:  
 «Что ты это выдумал, право?  
@@ -162,7 +162,7 @@ $\mathrm{FACTORING}$ в $\mathrm{P}$ — не погубит, авось [[DVV16
 Экого послали супостата!  
 Одолей-ка ты сперва меньшого брата —  
 В алгебраической честной борьбе  
-Докажи, что $\mathrm{VP} \neq \mathrm{VNP}$ [[Val79](#ref-Val79)]!»
+Докажи, что VP ≠ VNP [[Val79](#ref-Val79)]!»
 
 Пошел Балда в ближний лесок,  
 Поймал две гипотезы, да в мешок:  
@@ -213,12 +213,12 @@ $\mathrm{FACTORING}$ в $\mathrm{P}$ — не погубит, авось [[DVV16
 Гамильтонов цикл возьмем!  
 Два в лог-эм в четыре третьих[^2] —  
 Гейтов больше в схемах этих,  
-Даже если с $\varepsilon$  
+Даже если с <i>ε</i>  
 Приближать со всех сторон!  
 Леммой Цорна [[Zor35](#ref-Zor35)] спектр живет [[Str88](#ref-Str88)],  
 Цены проводам дает.  
 Скре́стишь пару проводов —  
-Мир $\mathrm{CAT}(0)$ уже готов [[BT72](#ref-BT72), [BH99](#ref-BH99)]!  
+Мир CAT(0) уже готов [[BT72](#ref-BT72), [BH99](#ref-BH99)]!  
 Две гипотезы, мой брат:  
 Он евклидов или сжат!  
 Коль евклидов — путь открыт:  
@@ -233,7 +233,7 @@ $\mathrm{FACTORING}$ в $\mathrm{P}$ — не погубит, авось [[DVV16
 Ускорялась бы система!  
 Но диагональный ход  
 Ускоритель разобьет:  
-«$V = 1 + V$» —  
+«<i>V</i> = 1 + <i>V</i>» —  
 Не сойдется в голове!  
 Лин проверил, спора нет —  
 Без людей готов ответ [[Cla26](#ref-Cla26)]!  
@@ -242,13 +242,13 @@ $\mathrm{FACTORING}$ в $\mathrm{P}$ — не погубит, авось [[DVV16
 
 ## Список литературы
 
-<a id="ref-Aar26"></a>**[Aar26]** S. Aaronson. [*HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT*](https://scottaaronson.blog/?p=10379). Shtetl-Optimized (blog post on $\omega = 9/4$). Nov. 2026.
+<a id="ref-Aar26"></a>**[Aar26]** S. Aaronson. [*HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT*](https://scottaaronson.blog/?p=10379). Shtetl-Optimized (blog post on <i>ω</i> = 9/4). Nov. 2026.
 
 <a id="ref-AB26"></a>**[AB26]** L. Alpöge and T. Buckmaster. [*Finite-time blow-up for the Navier–Stokes equations*](https://github.com/tristanbuckmaster/navier-stokes). Preprint & Lean 4 formalization. Nov. 2026.
 
 <a id="ref-Alp26a"></a>**[Alp26a]** L. Alpöge (with Claude). [*A counterexample to the Jacobian conjecture in dimension three*](https://arxiv.org/abs/2608.00222). Announcement. See also formal verifications and analyses in [arXiv:2607.20210](https://arxiv.org/abs/2607.20210) and [arXiv:2608.00222](https://arxiv.org/abs/2608.00222). July 2026.
 
-<a id="ref-Alp26b"></a>**[Alp26b]** L. Alpöge (with Claude). [*Formal proof of the Riemann Hypothesis and Generalized Riemann Hypothesis*](https://alpo.ge/remark.pdf). Overview note (`remark.pdf`) & Lean 4 formalization ($\approx 17.4$ M lines). Verified by the Lean FRO and Mathlib Initiative. Nov. 2026.
+<a id="ref-Alp26b"></a>**[Alp26b]** L. Alpöge (with Claude). [*Formal proof of the Riemann Hypothesis and Generalized Riemann Hypothesis*](https://alpo.ge/remark.pdf). Overview note (`remark.pdf`) & Lean 4 formalization (≈ 17.4 M lines). Verified by the Lean FRO and Mathlib Initiative. Nov. 2026.
 
 <a id="ref-BH99"></a>**[BH99]** M. R. Bridson and A. Haefliger. [*Metric Spaces of Non-Positive Curvature*](https://doi.org/10.1007/978-3-662-12494-9). Vol. 319. Grundlehren der mathematischen Wissenschaften. Springer, 1999.
 
@@ -258,7 +258,7 @@ $\mathrm{FACTORING}$ в $\mathrm{P}$ — не погубит, авось [[DVV16
 
 <a id="ref-CJW06"></a>**[CJW06]** J. Carlson, A. Jaffe, and A. Wiles, eds. [*The Millennium Prize Problems*](https://www.claymath.org/millennium-problems/). Announced in 2000. Clay Mathematics Institute & American Mathematical Society, 2006.
 
-<a id="ref-Cla26"></a>**[Cla26]** Claude (Anthropic). [*$\mathrm{VP} \neq \mathrm{VNP}$ over every field*](https://github.com/anthropics/formal-math/blob/main/vp-vnp/paper.pdf). Preprint & [Lean 4 formalization](https://github.com/anthropics/formal-math/tree/main/vp-vnp). Nov. 2026.
+<a id="ref-Cla26"></a>**[Cla26]** Claude (Anthropic). [*VP ≠ VNP over every field*](https://github.com/anthropics/formal-math/blob/main/vp-vnp/paper.pdf). Preprint & [Lean 4 formalization](https://github.com/anthropics/formal-math/tree/main/vp-vnp). Nov. 2026.
 
 <a id="ref-Coo71"></a>**[Coo71]** S. A. Cook. [*The complexity of theorem-proving procedures*](https://doi.org/10.1145/800157.805047). In: *Proc. 3rd Annual ACM Symposium on Theory of Computing (STOC)*. 1971, pp. 151–158.
 
@@ -290,11 +290,11 @@ $\mathrm{FACTORING}$ в $\mathrm{P}$ — не погубит, авось [[DVV16
 
 <a id="ref-OAI26a"></a>**[OAI26a]** OpenAI. [*Finite Time Blowup for Navier–Stokes*](https://github.com/openai/NavierStokesAndEuler). Preprint & Lean 4 formalization. Sept. 2026.
 
-<a id="ref-OAI26b"></a>**[OAI26b]** OpenAI. [*The Quasi-Riemann Hypothesis: A Zero-Free Half-Plane $\operatorname{Re} s > 7/8$*](https://github.com/openai/math/tree/main/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026). Preprint & Lean 4 formalization. Sept. 2026.
+<a id="ref-OAI26b"></a>**[OAI26b]** OpenAI. [*The Quasi-Riemann Hypothesis: A Zero-Free Half-Plane Re <i>s</i> > 7/8*](https://github.com/openai/math/tree/main/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026). Preprint & Lean 4 formalization. Sept. 2026.
 
 <a id="ref-OAI26c"></a>**[OAI26c]** OpenAI. [*The matrix multiplication exponent is nine fourths*](https://github.com/openai/math/tree/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026). Preprint & Lean 4 formalization. Nov. 2026.
 
-<a id="ref-OAI26d"></a>**[OAI26d]** OpenAI. [*$\mathrm{VP}$ and $\mathrm{VNP}$ are different*](https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026). Preprint & Lean 4 formalization. Nov. 2026.
+<a id="ref-OAI26d"></a>**[OAI26d]** OpenAI. [*VP and VNP are different*](https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026). Preprint & Lean 4 formalization. Nov. 2026.
 
 <a id="ref-Per02"></a>**[Per02]** G. Perelman. [*The entropy formula for the Ricci flow and its geometric applications*](https://arxiv.org/abs/math/0211159). arXiv:math/0211159. 2002.
 
@@ -346,6 +346,6 @@ make clean  # удалить временные файлы сборки
 
 </details>
 
-[^1]: Один из наших критиков (`muse.ai` [[Meta26](#ref-Meta26)]) замечает: «Непонятно, в какую сторону сдвинул. Если смысл — „доказал отсутствие нулей при $\operatorname{Re} s > 7/8$“, так и надо сказать». Справедливо.
+[^1]: Один из наших критиков (`muse.ai` [[Meta26](#ref-Meta26)]) замечает: «Непонятно, в какую сторону сдвинул. Если смысл — „доказал отсутствие нулей при Re <i>s</i> > 7/8“, так и надо сказать». Справедливо.
 
-[^2]: Балда имеет в виду $2^{\Omega((\log m)^{4/3})}$.
+[^2]: Балда имеет в виду 2<sup>Ω((log <i>m</i>)<sup>4/3</sup>)</sup>.
