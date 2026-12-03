@@ -332,25 +332,12 @@ def main() -> None:
     title = latex_to_unicode(extract_braced(tex, r"\title"))
     author_raw = extract_braced(tex, r"\author")
     thanks_raw = extract_braced(author_raw, r"\thanks")
-    author_name = author_raw.split(r"\thanks{")[0].strip()
-    date_str = latex_to_unicode(extract_braced(tex, r"\date"))
-
     thanks_md = latex_to_unicode(replace_cites(thanks_raw))
-    footnotes.append(("ai", thanks_md))
-
-    m_abs = re.search(r"\\begin\{abstract\}(.*?)\\end\{abstract\}", tex, re.S)
-    abstract_md = latex_to_unicode(replace_cites(m_abs.group(1).strip())) if m_abs else ""
 
     lines_out = [
         f"# {title.strip('*')}",
         "",
-        f"**{author_name}**[^ai] · *{date_str}*",
-        "",
-        "> 📄 Также доступна [версия в PDF (balda.pdf)](balda.pdf).",
-        "",
-        "## Abstract",
-        "",
-        abstract_md,
+        "> 📄 [Академическая версия в PDF (balda.pdf)](balda.pdf)",
         "",
     ]
 
@@ -358,9 +345,8 @@ def main() -> None:
     body = tex.split(r"\end{abstract}", 1)[1]
     body = body.split(r"\printbibliography", 1)[0]
 
-    # Split into sections (normal and appendix)
+    # Keep only the appendix heading; omit main section headings (1-4)
     in_appendix = False
-    sec_num = 0
     pattern = re.compile(
         r"(\\appendix)|\\section(?:\[[^\]]*\])?\{((?:[^{}]|\{[^{}]*\})*)\}(?:\\label\{[^}]*\})?|\\begin\{tale\}(.*?)\\end\{tale\}",
         re.S,
@@ -369,14 +355,11 @@ def main() -> None:
         if m.group(1):
             in_appendix = True
         elif m.group(2) is not None:
-            sec_title = latex_to_unicode(replace_cites(m.group(2)))
             if in_appendix:
+                sec_title = latex_to_unicode(replace_cites(m.group(2)))
                 lines_out.append('<a id="приложение-a-песня-балды"></a>')
                 lines_out.append(f"## Приложение A. {sec_title}")
-            else:
-                sec_num += 1
-                lines_out.append(f"## {sec_num}. {sec_title}")
-            lines_out.append("")
+                lines_out.append("")
         elif m.group(3) is not None:
             tale_raw = m.group(3).strip()
             stanzas = re.split(r"\n\s*\n", tale_raw)
@@ -403,16 +386,12 @@ def main() -> None:
         lines_out.append(format_bib_entry(e))
         lines_out.append("")
 
-    # Footnotes
-    if footnotes:
-        lines_out.append("---")
-        lines_out.append("")
-        for fn_id, fn_text in footnotes:
-            lines_out.append(f"[^{fn_id}]: {fn_text}")
-            lines_out.append("")
-
-    # Compact build instructions at the bottom
+    # AI-Use Disclosure at the end
     lines_out.extend([
+        "---",
+        "",
+        thanks_md,
+        "",
         "<details>",
         "<summary>Сборка из исходников (LaTeX / Markdown)</summary>",
         "",
@@ -427,6 +406,13 @@ def main() -> None:
         "",
         "</details>",
     ])
+
+    # Footnotes
+    if footnotes:
+        lines_out.append("")
+        for fn_id, fn_text in footnotes:
+            lines_out.append(f"[^{fn_id}]: {fn_text}")
+            lines_out.append("")
 
     OUT_PATH.write_text("\n".join(lines_out).rstrip() + "\n", encoding="utf-8")
     print(f"Generated {OUT_PATH} ({len(bib_entries)} references, {len(footnotes)} footnotes).")

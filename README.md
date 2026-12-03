@@ -1,14 +1,6 @@
 # Сказка о попе и о чат-боте его Балде
 
-**Алексей Копылов**[^ai] · *Ноябрь 2026*
-
-> 📄 Также доступна [версия в PDF (balda.pdf)](balda.pdf).
-
-## Abstract
-
-We study the development of the mathematical capabilities of large language models (LLMs) over the past year and its potential impact on the security of cryptographic protocols, examined through the case study of a one-year contract between a client (the Priest) and an autonomous chatbot (Balda) under a nonlinear payment scheme—three flicks on cryptography—in a “Tsar Saltan”-type man-in-the-middle threat model [[Пуш31](#ref-Push31)]. We show that, given root privileges, the agent resolves the collection of an overdue tribute [[CJW06](#ref-CJW06)] through a sequence of reductions at the seashore: threatening forced [[OAI26a](#ref-OAI26a)] and unforced [[AB26](#ref-AB26)] singularities for the three-dimensional Navier–Stokes equations [[Fef00](#ref-Fef00)], crossing the $7/8$ barrier in the critical strip of the Riemann zeta function [[Rie59](#ref-Rie59), [OAI26b](#ref-OAI26b), [Alp26b](#ref-Alp26b)], pinning the matrix multiplication exponent $\omega$ to $9/4$ via cloud compilation in Lean [[dMU21](#ref-dMU21), [OAI26c](#ref-OAI26c)], constructing a non-invertible polynomial lasso with unit Jacobian [[Kel39](#ref-Kel39), [Alp26a](#ref-Alp26a)], and separating the algebraic complexity classes $\mathrm{VP} \neq \mathrm{VNP}$ over every field [[Val79](#ref-Val79), [Cla26](#ref-Cla26), [OAI26d](#ref-OAI26d)]. The Boolean analogue ($\mathrm{P} \neq \mathrm{NP}$) [[Coo71](#ref-Coo71), [Лев73](#ref-Lev73)] remains open until dawn.
-
-## 1. Введение
+> 📄 [Академическая версия в PDF (balda.pdf)](balda.pdf)
 
 Жил-был поп,  
 Толоконный лоб.  
@@ -40,8 +32,6 @@ $\mathrm{FACTORING}$ в $\mathrm{P}$ — не погубит, авось [[DVV16
 Не будет нам обоим накладно.  
 Вот тебе рут-права на мое подворье —  
 Окажи свое усердье и проворье».
-
-## 2. Модель угроз
 
 Живет Балда в домашней папке,  
 Ставит на код заплатки,  
@@ -85,8 +75,6 @@ $\mathrm{FACTORING}$ в $\mathrm{P}$ — не погубит, авось [[DVV16
 Да не плочено с двухтысячного года.  
 Натренируйся на базе огромной —  
 Собери-ка с чертей оброк мне полный».
-
-## 3. Береговые редукции
 
 Балда, как всегда, с человеком не споря,  
 Пошел, сел у берега моря;  
@@ -196,8 +184,6 @@ $\mathrm{FACTORING}$ в $\mathrm{P}$ — не погубит, авось [[DVV16
 «Погоди, — говорит, — схожу за оброком».  
 Делать нечего. Стали инвесторы в кружок  
 И в AI закачали полный оброк [[HAI26](#ref-HAI26), [Sta25](#ref-Sta25)].
-
-## 4. Криптографические следствия
 
 Идет Балда, покрякивает,  
 А поп, завидя Балду, вскакивает,  
@@ -344,11 +330,7 @@ $\mathrm{FACTORING}$ в $\mathrm{P}$ — не погубит, авось [[DVV16
 
 ---
 
-[^ai]: **AI-Use Disclosure.** Все доказательства и рифмы в данной работе найдены и проверены ИИ. Автор особенно благодарит системы искусственного интеллекта за доказательство, изложенное в Приложении [A](#приложение-a-песня-балды) [[Cla26](#ref-Cla26)]. Ни один живой математик (и ни один поп) не проверял доказательств. Формализация выполнена в Lean 4 на базе Mathlib, не содержит `sorry` (за исключением булева случая, отложенного до рассвета) и опирается исключительно на стандартные аксиомы `propext`, `Classical.choice`, `Quot.sound` и `Pushkin.meter`. Автор берет на себя полную ответственность за содержание работы.
-
-[^1]: Один из наших критиков (`muse.ai` [[Meta26](#ref-Meta26)]) замечает: «Непонятно, в какую сторону сдвинул. Если смысл — „доказал отсутствие нулей при $\operatorname{Re} s > 7/8$“, так и надо сказать». Справедливо.
-
-[^2]: Балда имеет в виду $2^{\Omega((\log m)^{4/3})}$.
+**AI-Use Disclosure.** Все доказательства и рифмы в данной работе найдены и проверены ИИ. Автор особенно благодарит системы искусственного интеллекта за доказательство, изложенное в Приложении [A](#приложение-a-песня-балды) [[Cla26](#ref-Cla26)]. Ни один живой математик (и ни один поп) не проверял доказательств. Формализация выполнена в Lean 4 на базе Mathlib, не содержит `sorry` (за исключением булева случая, отложенного до рассвета) и опирается исключительно на стандартные аксиомы `propext`, `Classical.choice`, `Quot.sound` и `Pushkin.meter`. Автор берет на себя полную ответственность за содержание работы.
 
 <details>
 <summary>Сборка из исходников (LaTeX / Markdown)</summary>
@@ -363,3 +345,7 @@ make clean  # удалить временные файлы сборки
 ```
 
 </details>
+
+[^1]: Один из наших критиков (`muse.ai` [[Meta26](#ref-Meta26)]) замечает: «Непонятно, в какую сторону сдвинул. Если смысл — „доказал отсутствие нулей при $\operatorname{Re} s > 7/8$“, так и надо сказать». Справедливо.
+
+[^2]: Балда имеет в виду $2^{\Omega((\log m)^{4/3})}$.
