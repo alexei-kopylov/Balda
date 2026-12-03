@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate a mobile-friendly GitHub Flavored Markdown version (balda.md)
+"""Generate a mobile-friendly GitHub Flavored Markdown README.md
 from src/balda.tex and src/references.bib."""
 
 from pathlib import Path
@@ -8,7 +8,7 @@ import re
 ROOT = Path(__file__).resolve().parent.parent
 TEX_PATH = ROOT / "src" / "balda.tex"
 BIB_PATH = ROOT / "src" / "references.bib"
-OUT_PATH = ROOT / "balda.md"
+OUT_PATH = ROOT / "README.md"
 
 
 def latex_to_unicode(text: str) -> str:
@@ -410,6 +410,23 @@ def main() -> None:
         for fn_id, fn_text in footnotes:
             lines_out.append(f"[^{fn_id}]: {fn_text}")
             lines_out.append("")
+
+    # Compact build instructions at the bottom
+    lines_out.extend([
+        "<details>",
+        "<summary>Сборка из исходников (LaTeX / Markdown)</summary>",
+        "",
+        "Исходники лежат в [`src/balda.tex`](src/balda.tex) и [`src/references.bib`](src/references.bib).",
+        "Для пересборки `balda.pdf` и `README.md` (требуется TeX Live с `xelatex`/`bibtex`/`biblatex` и Python 3):",
+        "",
+        "```bash",
+        "make        # собрать balda.pdf и README.md",
+        "make readme # обновить только README.md",
+        "make clean  # удалить временные файлы сборки",
+        "```",
+        "",
+        "</details>",
+    ])
 
     OUT_PATH.write_text("\n".join(lines_out).rstrip() + "\n", encoding="utf-8")
     print(f"Generated {OUT_PATH} ({len(bib_entries)} references, {len(footnotes)} footnotes).")

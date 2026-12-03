@@ -1,15 +1,15 @@
 SRC_DIR := src
 TARGET  := balda
 
-.PHONY: all pdf md clean
+.PHONY: all pdf readme clean
 
-all: pdf md
+all: pdf readme
 
 pdf: $(TARGET).pdf
 
-md: $(TARGET).md
+readme: README.md
 
-$(TARGET).md: $(SRC_DIR)/$(TARGET).tex $(SRC_DIR)/references.bib scripts/tex2md.py
+README.md: $(SRC_DIR)/$(TARGET).tex $(SRC_DIR)/references.bib scripts/tex2md.py
 	python3 scripts/tex2md.py
 
 $(TARGET).pdf: $(SRC_DIR)/$(TARGET).tex $(SRC_DIR)/references.bib
