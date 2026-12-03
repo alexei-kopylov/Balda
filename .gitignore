@@ -1,0 +1,17 @@
+# LaTeX / Biber build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*-blx.bib
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+src/balda.pdf
+
+# macOS
+.DS_Store
